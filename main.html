@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Sign Up Designs</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            max-width: 800px;
+            width: 100%;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 32px;
+        }
+
+        .designs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .design-card {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+
+        .design-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            border-color: #667eea;
+        }
+
+        .design-number {
+            font-size: 48px;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .design-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .design-description {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.4;
+        }
+
+        .preview-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 8px 16px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: background 0.3s ease;
+        }
+
+        .preview-btn:hover {
+            background: #5a67d8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Login & Sign Up Page Designs</h1>
+        <div class="designs-grid">
+            <div class="design-card" onclick="openDesign('index.html')">
+                <div class="design-number">1</div>
+                <div class="design-title">Classic Modern</div>
+                <div class="design-description">Clean design with gradient background and smooth transitions</div>
+                <a href="#" class="preview-btn" onclick="event.stopPropagation(); openDesign('index.html')">Preview</a>
+            </div>
+
+            <div class="design-card" onclick="openDesign('index1.html')">
+                <div class="design-number">2</div>
+                <div class="design-title">Refined Style</div>
+                <div class="design-description">Enhanced version of the classic design with improved styling</div>
+                <a href="#" class="preview-btn" onclick="event.stopPropagation(); openDesign('index1.html')">Preview</a>
+            </div>
+
+            <div class="design-card" onclick="openDesign('index2.html')">
+                <div class="design-number">3</div>
+                <div class="design-title">Pink Gradient</div>
+                <div class="design-description">Beautiful pink theme with remember me and forgot password options</div>
+                <a href="#" class="preview-btn" onclick="event.stopPropagation(); openDesign('index2.html')">Preview</a>
+            </div>
+
+            <div class="design-card" onclick="openDesign('index3.html')">
+                <div class="design-number">4</div>
+                <div class="design-title">Sliding Panels</div>
+                <div class="design-description">Advanced design with sliding animations and social login buttons</div>
+                <a href="#" class="preview-btn" onclick="event.stopPropagation(); openDesign('index3.html')">Preview</a>
+            </div>
+
+            <div class="design-card" onclick="openDesign('index4.html')">
+                <div class="design-number">5</div>
+                <div class="design-title">Professional</div>
+                <div class="design-description">Professional design with icons, custom checkboxes, and social integration</div>
+                <a href="#" class="preview-btn" onclick="event.stopPropagation(); openDesign('index4.html')">Preview</a>
+            </div>
+
+            <div class="design-card" onclick="openDesign('index5.html')">
+                <div class="design-number">6</div>
+                <div class="design-title">Dark Glassmorphism</div>
+                <div class="design-description">Modern dark theme with glassmorphism effects and animated backgrounds</div>
+                <a href="#" class="preview-btn" onclick="event.stopPropagation(); openDesign('index5.html')">Preview</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openDesign(filename) {
+            window.open(filename, '_blank');
+        }
+    </script>
+</body>
+</html>
